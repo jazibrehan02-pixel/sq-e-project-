@@ -1,0 +1,6 @@
+# Student Management System Requirements
+# No external libraries are required
+# This project uses only Python standard library
+
+# Python version (recommended)
+python>=3.8
